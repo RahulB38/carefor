@@ -1,0 +1,61 @@
+﻿id,name,salt,form,category,pack,mrp,quantity,prescription,search_words
+CF001,Paracetamol 500,Paracetamol 500 mg,Tablet,Fever & Pain,1x10,18,6,no,crocin dolo bukhar badan dard
+CF002,Paracetamol 650,Paracetamol 650 mg,Tablet,Fever & Pain,1x15,32,16,no,dolo crocin bukhar badan dard
+CF003,Paracetamol Syrup,Paracetamol 125 mg/5 ml,Syrup,Fever & Pain,60 ml,38,22,no,baby fever bukhar bachha
+CF004,Ibuprofen 400,Ibuprofen 400 mg,Tablet,Fever & Pain,1x15,24,74,yes,brufen dard sujan
+CF005,Aceclofenac 100,Aceclofenac 100 mg,Tablet,Fever & Pain,1x10,46,7,yes,dard jod
+CF006,Diclofenac Gel,Diclofenac 1%,Gel,Fever & Pain,30 g,85,21,no,volini moov dard kamar
+CF007,Amoxicillin 500,Amoxicillin 500 mg,Capsule,Antibiotics,1x10,78,115,yes,mox
+CF008,Azithromycin 500,Azithromycin 500 mg,Tablet,Antibiotics,1x3,72,38,yes,azee azithral
+CF009,Cefixime 200,Cefixime 200 mg,Tablet,Antibiotics,1x10,108,7,yes,zifi taxim
+CF010,Ciprofloxacin 500,Ciprofloxacin 500 mg,Tablet,Antibiotics,1x10,44,15,yes,ciplox
+CF011,Doxycycline 100,Doxycycline 100 mg,Capsule,Antibiotics,1x10,35,47,yes,doxy
+CF012,Metronidazole 400,Metronidazole 400 mg,Tablet,Antibiotics,1x15,22,0,yes,flagyl metrogyl
+CF013,Metformin 500,Metformin 500 mg,Tablet,Diabetes,1x15,28,9,yes,glycomet sugar
+CF014,Metformin SR 1000,Metformin 1000 mg SR,Tablet,Diabetes,1x15,62,83,yes,glycomet sugar
+CF015,Glimepiride 1,Glimepiride 1 mg,Tablet,Diabetes,1x15,58,80,yes,amaryl sugar
+CF016,Glimepiride 2,Glimepiride 2 mg,Tablet,Diabetes,1x15,84,89,yes,amaryl sugar
+CF017,Sitagliptin 100,Sitagliptin 100 mg,Tablet,Diabetes,1x10,145,9,yes,januvia sugar
+CF018,Amlodipine 5,Amlodipine 5 mg,Tablet,Heart & BP,1x15,34,69,yes,amlong bp
+CF019,Telmisartan 40,Telmisartan 40 mg,Tablet,Heart & BP,1x15,88,56,yes,telma bp
+CF020,Losartan 50,Losartan 50 mg,Tablet,Heart & BP,1x15,96,33,yes,losar bp
+CF021,Atorvastatin 10,Atorvastatin 10 mg,Tablet,Heart & BP,1x15,92,5,yes,atorva cholesterol
+CF022,Rosuvastatin 10,Rosuvastatin 10 mg,Tablet,Heart & BP,1x15,165,53,yes,rosuvas cholesterol
+CF023,Metoprolol 25,Metoprolol 25 mg,Tablet,Heart & BP,1x15,74,19,yes,metxl bp
+CF024,Pantoprazole 40,Pantoprazole 40 mg,Tablet,Stomach & Digestion,1x15,98,0,yes,pan pantocid gas acidity
+CF025,Omeprazole 20,Omeprazole 20 mg,Capsule,Stomach & Digestion,1x15,52,3,yes,omez gas acidity
+CF026,Ondansetron 4,Ondansetron 4 mg,Tablet,Stomach & Digestion,1x10,48,95,yes,emeset ulti vomit
+CF027,ORS Powder Orange,Oral rehydration salts,Sachet,Stomach & Digestion,21 g,22,83,no,electral dast loose motion
+CF028,Antacid Gel Mint,Magnesium + Aluminium hydroxide,Syrup,Stomach & Digestion,170 ml,125,54,no,digene gelusil gas acidity
+CF029,Lactulose Solution,Lactulose 10 g/15 ml,Syrup,Stomach & Digestion,200 ml,230,8,no,duphalac kabz constipation
+CF030,Cetirizine 10,Cetirizine 10 mg,Tablet,Cold & Allergy,1x10,20,44,no,cetzine allergy chhink
+CF031,Levocetirizine 5,Levocetirizine 5 mg,Tablet,Cold & Allergy,1x10,42,18,yes,levocet allergy
+CF032,Montelukast LC,Montelukast 10 mg + Levocetirizine 5 mg,Tablet,Cold & Allergy,1x10,155,49,yes,montair allergy
+CF033,Cough Syrup DX,Dextromethorphan 10 mg/5 ml,Syrup,Cold & Allergy,100 ml,110,8,yes,khansi cough
+CF034,Saline Nasal Drops,Sodium chloride 0.65%,Drops,Cold & Allergy,20 ml,65,95,no,nasivion naak
+CF035,Vitamin C 500,Ascorbic acid 500 mg,Tablet,Vitamins,1x15,30,69,no,limcee
+CF036,Vitamin D3 60K,Cholecalciferol 60000 IU,Capsule,Vitamins,1x4,120,0,yes,calcirol uprise
+CF037,Calcium + D3,Calcium 500 mg + Vitamin D3 250 IU,Tablet,Vitamins,1x15,110,4,no,shelcal haddi
+CF038,B-Complex,Vitamin B complex,Capsule,Vitamins,1x20,45,41,no,becosules
+CF039,Iron Folic,Iron 100 mg + Folic acid 1.5 mg,Tablet,Vitamins,1x15,85,73,no,khoon iron
+CF040,Clotrimazole Cream,Clotrimazole 1%,Cream,Skin Care,20 g,78,61,no,candid daad khujli
+CF041,Calamine Lotion,Calamine,Lotion,Skin Care,100 ml,140,3,no,lacto khujli
+CF042,Povidone Ointment,Povidone iodine 5%,Ointment,First Aid,20 g,68,45,no,betadine chot
+CF043,Antiseptic Liquid,Chloroxylenol,Liquid,First Aid,125 ml,82,97,no,dettol savlon
+CF044,Cotton Roll,Absorbent cotton,Surgical,First Aid,100 g,60,29,no,rui cotton
+CF045,Crepe Bandage 10 cm,Elastic bandage,Surgical,First Aid,1 pc,190,3,no,patti garam
+CF046,Adhesive Strips,Medicated strip,Surgical,First Aid,20 pcs,40,39,no,band aid bandaid patti
+CF047,3 Ply Mask,Disposable mask,Surgical,First Aid,50 pcs,150,116,no,face mask
+CF048,Digital Thermometer,,Device,Health Devices,1 pc,199,0,no,bukhar temperature
+CF049,BP Monitor,,Device,Health Devices,1 pc,1650,3,no,bp machine blood pressure omron
+CF050,Glucometer Kit,,Device,Health Devices,1 kit,999,88,no,sugar machine accu chek
+CF051,Glucose Test Strips,,Device,Health Devices,50 strips,850,26,no,sugar strip accu chek
+CF052,Pulse Oximeter,,Device,Health Devices,1 pc,1100,93,no,oxygen spo2
+CF053,Nebulizer,,Device,Health Devices,1 pc,1899,9,no,bhaap machine saans
+CF054,Baby Diapers M,,Baby care,Baby & Mother,20 pcs,299,60,no,pampers huggies
+CF055,Baby Lotion,,Baby care,Baby & Mother,200 ml,210,61,no,johnson
+CF056,Gripe Water,Dill oil + sodium bicarbonate,Liquid,Baby & Mother,150 ml,75,36,no,bachha pet
+CF057,Sanitary Pads XL,,Personal care,Personal Care,15 pcs,120,6,no,whisper stayfree
+CF058,Hand Sanitizer,Ethyl alcohol 70%,Liquid,Personal Care,100 ml,50,10,no,sanitizer
+CF059,Adult Diapers L,,Personal care,Personal Care,10 pcs,480,22,no,friends
+CF060,Glucose Powder,Dextrose,Powder,Personal Care,200 g,70,0,no,glucon

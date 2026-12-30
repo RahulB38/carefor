@@ -1,0 +1,53 @@
+{
+  "demo": true,
+  "siteUrl": "",
+  "name": "CareFor",
+  "fullName": "CareFor Medical Store",
+  "since": "1959",
+  "owner": {
+    "en": "Naveen Kumar",
+    "hi": "नवीन कुमार"
+  },
+  "address": {
+    "en": "Main Market, Jewar, Gautam Buddha Nagar, Uttar Pradesh 203135",
+    "hi": "मेन मार्केट, जेवर, गौतम बुद्ध नगर, उत्तर प्रदेश 203135"
+  },
+  "addressShort": {
+    "en": "Main Market, Jewar",
+    "hi": "मेन मार्केट, जेवर"
+  },
+  "phoneDisplay": "+91 00000 00000",
+  "phone": "",
+  "whatsapp": "",
+  "email": "hello@carefor.example",
+  "opens": 8,
+  "closes": 22,
+  "stockUpdated": {
+    "en": "30 December 2026",
+    "hi": "30 दिसंबर 2026"
+  },
+  "gstin": "09XXXXX0000X0XX",
+  "licence": {
+    "number": "UP00-20B-000000, UP00-21B-000000",
+    "holder": {
+      "en": "Naveen Kumar",
+      "hi": "नवीन कुमार"
+    },
+    "issued": {
+      "en": "1 January 2026",
+      "hi": "1 जनवरी 2026"
+    },
+    "valid": {
+      "en": "31 December 2030",
+      "hi": "31 दिसंबर 2030"
+    }
+  },
+  "pharmacist": {
+    "name": {
+      "en": "Amit Sharma",
+      "hi": "अमित शर्मा"
+    },
+    "qualification": "B.Pharm",
+    "reg": "UP-00000"
+  }
+}
